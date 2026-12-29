@@ -1,7 +1,8 @@
 # Changes here will be overwritten by Copier
-_commit: 5d84821
+_commit: 5970fc1
 _src_path: gh:audivir/copier-template
 description: Keeps the tokens of gh and gt in gopass or the macOS Keychain instead of plaintext files
+forge: github
 github_org: audivir
 project_name: git-cli-wrapper
 project_slug: git_cli_wrapper
